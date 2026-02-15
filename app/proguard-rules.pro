@@ -1,0 +1,13 @@
+# Add project specific ProGuard rules here.
+# You can control the set of applied configuration files using the
+# proguardFiles setting in build.gradle.
+#
+# For more details, see
+#   http://developer.android.com/guide/developing/tools/proguard.html
+
+# Keep Room entities and DAOs
+-keep class com.mobilesat.fieldinventory.data.local.entity.** { *; }
+-keep class com.mobilesat.fieldinventory.data.local.dao.** { *; }
+
+# Keep WorkManager
+-keep class androidx.work.** { *; }
